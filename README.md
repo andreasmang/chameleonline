@@ -20,4 +20,4 @@ The site is built with Jekyll and deployed to GitHub Pages on every push to `mai
 | NSF support (bottom of both pages) | `_includes/support.html` |
 | Additional support for one summer school | `additional_support` in its `_data/summerschool20XX.yml` |
 | Styles | `assets/css/site.css` |
-| Images and logos | `files/` |
+| Images and logos (2025 logo: `files/logos/chameleonline-2025.svg`) | `files/` |

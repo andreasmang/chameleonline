@@ -254,6 +254,8 @@ details[open] summary::after { content: "\2212"; }
 .page-hero h1 { margin-bottom: 0.25rem; font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; letter-spacing: -0.025em; }
 .page-hero .lead { margin-bottom: 32px; }
 .jump { margin: 0 0 32px; }
+.edition-head { margin-bottom: 24px; }
+.edition-logo { justify-self: center; width: 100%; max-width: 330px; }
 .subhead-list { margin-top: 32px; }
 .back { display: inline-block; margin-bottom: 24px; font-size: 0.95rem; font-weight: 600; text-decoration: none; }
 
@@ -293,6 +295,7 @@ details[open] summary::after { content: "\2212"; }
   .hero { padding-block: 32px 44px; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .hero-logo { order: -1; justify-self: start; max-width: 150px; }
+  .edition-logo { order: -1; justify-self: start; max-width: 200px; }
   .nav-long {
     position: absolute; width: 1px; height: 1px; margin: -1px;
     overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;

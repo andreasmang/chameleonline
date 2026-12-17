@@ -9,15 +9,20 @@ description: Topics, schedule, speakers, posters, and participants of the CHAMEL
 <section class="page-hero">
   <div class="wrap">
     <a class="back" href="{{ '/' | relative_url }}"><span aria-hidden="true">←</span> Back to CHAMELEON</a>
-    <p class="eyebrow">{{ d.dates }} · University of Houston</p>
-    <h1>Summer School 2025</h1>
-    <p class="lead">{{ d.participants | size }} participants from {{ institutions | size }} institutions attended the first CHAMELEON summer school at the University of Houston and presented {{ d.posters | size }} posters.</p>
-    <div class="actions jump">
-      <a class="btn" href="#topics">Topics</a>
-      <a class="btn" href="#schedule">Schedule</a>
-      <a class="btn" href="#speakers">Speakers</a>
-      <a class="btn" href="#posters">Posters</a>
-      <a class="btn" href="#participants">Participants</a>
+    <div class="hero-grid edition-head">
+      <div>
+        <p class="eyebrow">{{ d.dates }} · University of Houston</p>
+        <h1>Summer School 2025</h1>
+        <p class="lead">{{ d.participants | size }} participants from {{ institutions | size }} institutions attended the first CHAMELEON summer school at the University of Houston and presented {{ d.posters | size }} posters.</p>
+        <div class="actions jump">
+          <a class="btn" href="#topics">Topics</a>
+          <a class="btn" href="#schedule">Schedule</a>
+          <a class="btn" href="#speakers">Speakers</a>
+          <a class="btn" href="#posters">Posters</a>
+          <a class="btn" href="#participants">Participants</a>
+        </div>
+      </div>
+      <img class="edition-logo" src="{{ '/files/logos/chameleonline-2025.svg' | relative_url }}" alt="CHAMELEONLINE Summer School 2025 logo: a chameleon sitting on a regression line through colored data points" width="1400" height="1150">
     </div>
     <figure class="photo">
       <a href="{{ '/files/pics/summer-school-2025-participants.jpeg' | relative_url }}">
