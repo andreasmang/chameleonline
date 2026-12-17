@@ -1,11 +1,11 @@
-title: ChAMELEON
+title: CHAMELEON
 tagline: Machine Learning, Optimization and Inference
 description: >-
-  Lectures and a summer school at the University of Houston on computational and mathematical
-  methods in machine learning, inverse problems, and inference.
+  Lectures and a summer school on computational and mathematical methods in machine learning,
+  inverse problems, and inference. Next edition: August 9–13, 2027, Tufts University.
 lang: en-US
 author: Andreas Mang
-logo: /files/logos/chameleonline-logo.png
+logo: /files/logos/chameleon-logo.png
 
 plugins:
   - jekyll-seo-tag
@@ -15,7 +15,7 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /files/logos/social-card.png
+      image: /files/logos/social-card-2027.png
 
 exclude:
   - README.md

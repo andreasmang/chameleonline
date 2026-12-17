@@ -1,9 +1,10 @@
-/* ChAMELEON website styles */
+/* CHAMELEON website styles */
 
 :root {
-  --accent: #c8102e;
-  --accent-dark: #a00d25;
-  --accent-soft: #fcebee;
+  --brand: #3e8ede;       /* Tufts Blue; large text and decoration only (3.4:1 on white) */
+  --accent: #1f66ad;      /* darker shade of Tufts Blue for text, links, and buttons */
+  --accent-dark: #002e6d; /* Tufts Jumbo Blue */
+  --accent-soft: #eaf3fc;
   --ink: #1b1f2a;
   --text: #353b48;
   --muted: #5f6878;
@@ -112,13 +113,15 @@ p { margin: 0 0 1em; }
 .hero { padding-block: 72px 64px; border-bottom: 1px solid var(--line); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 48px; align-items: center; }
 .hero h1 { font-size: clamp(2rem, 4.4vw, 3.1rem); font-weight: 800; line-height: 1.12; letter-spacing: -0.025em; }
-.hero h1 .hl { color: var(--accent); }
+.hero h1 .hl { color: var(--brand); }
 .lead { margin: 1.25rem 0 0; max-width: 36em; color: var(--muted); font-size: 1.1rem; }
-.hero-logo { justify-self: end; width: 100%; max-width: 440px; }
+.hero-logo { justify-self: center; width: 100%; max-width: 340px; }
+.hero .eyebrow a { color: inherit; text-decoration: none; }
+.hero .eyebrow a:hover { text-decoration: underline; }
 
 /* Stats */
 
-.stats { border-bottom: 1px solid var(--line); }
+.stats { border: 1px solid var(--line); border-radius: var(--radius); }
 .stat-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); margin: 0; }
 .stat-grid > div { display: flex; flex-direction: column-reverse; padding: 24px 8px; text-align: center; }
 .stat-grid > div + div { border-left: 1px solid var(--line); }
@@ -135,6 +138,8 @@ p { margin: 0 0 1em; }
 main > .section:last-child, main > .page-hero:last-child { border-bottom: 0; }
 .section-head { max-width: 46em; margin-bottom: 28px; }
 .section-lead { margin: 0.6rem 0 0; color: var(--muted); }
+.section-next { background: var(--accent-soft); }
+.theme { margin: 0.5rem 0 0; color: var(--accent-dark); font-size: 1.25rem; font-weight: 600; line-height: 1.35; }
 
 .card { padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
 .card h3 { margin-bottom: 8px; }
@@ -142,7 +147,14 @@ main > .section:last-child, main > .page-hero:last-child { border-bottom: 0; }
 
 .split { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 40px; align-items: start; }
 
+.split-even { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; margin-bottom: 36px; }
+.split-even .photo { margin: 0; }
+
 /* Summer school overview */
+
+.strip { margin: 0 0 32px; }
+.strip img { width: 100%; }
+.strip figcaption { margin-top: 8px; color: var(--accent-dark); font-size: 1.15rem; font-weight: 700; text-align: center; }
 
 .photo { margin: 0 0 36px; }
 .photo img {
@@ -150,6 +162,7 @@ main > .section:last-child, main > .page-hero:last-child { border-bottom: 0; }
   object-fit: cover; object-position: 50% 60%;
   border-radius: var(--radius);
 }
+.split-even .photo img { aspect-ratio: 3 / 2; }
 .photo figcaption { margin-top: 10px; color: var(--muted); font-size: 0.9rem; }
 
 .facts dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px 16px; margin: 12px 0 0; font-size: 0.95rem; }
@@ -165,7 +178,7 @@ main > .section:last-child, main > .page-hero:last-child { border-bottom: 0; }
   font-variant-numeric: tabular-nums;
 }
 .topic p { color: var(--muted); font-size: 0.96rem; }
-.card-highlight { border-color: #f1c3cb; box-shadow: inset 4px 0 0 var(--accent); }
+.card-highlight { border-color: #bcd8f4; box-shadow: inset 4px 0 0 var(--brand); }
 .topic-grid .topic:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .hands-on { display: flex; align-items: center; gap: 16px 40px; margin-top: 16px; }
 .hands-on .muted { font-size: 0.96rem; }
@@ -183,7 +196,7 @@ main > .section:last-child, main > .page-hero:last-child { border-bottom: 0; }
 .schedule tbody th { color: var(--muted); font-weight: 550; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .schedule td { padding: 10px 12px; border-radius: 8px; }
 
-.k-lecture, .k-talk { background: var(--accent-soft); color: var(--accent-dark); font-weight: 600; }
+.k-lecture, .k-talk { background: #c9e0f8; color: var(--accent-dark); font-weight: 600; }
 .k-breakout, .k-qa { background: var(--slate-soft); color: var(--slate-ink); }
 .k-work { background: var(--green-soft); color: var(--green-ink); }
 .k-lunch { background: var(--soft); color: var(--muted); }
@@ -233,11 +246,13 @@ details[open] summary::after { content: "\2212"; }
 .support img { flex: none; width: 88px; }
 .support p { margin: 0; color: var(--muted); }
 
-/* Participants page */
+/* Summer school 2025 page */
 
 .page-hero { padding-block: 40px 48px; border-bottom: 1px solid var(--line); }
 .page-hero h1 { margin-bottom: 0.25rem; font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; letter-spacing: -0.025em; }
 .page-hero .lead { margin-bottom: 32px; }
+.jump { margin: 0 0 32px; }
+.subhead-list { margin-top: 32px; }
 .back { display: inline-block; margin-bottom: 24px; font-size: 0.95rem; font-weight: 600; text-decoration: none; }
 
 .poster-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
@@ -258,7 +273,7 @@ details[open] summary::after { content: "\2212"; }
 /* Narrow screens */
 
 @media (max-width: 860px) {
-  .split, .resource-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .split, .split-even, .resource-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
 }
 
 @media (max-width: 760px) {
@@ -275,7 +290,11 @@ details[open] summary::after { content: "\2212"; }
 
   .hero { padding-block: 32px 44px; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-  .hero-logo { order: -1; justify-self: start; max-width: 240px; }
+  .hero-logo { order: -1; justify-self: start; max-width: 150px; }
+  .nav-long {
+    position: absolute; width: 1px; height: 1px; margin: -1px;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
 
   .stat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .stat-grid > div:nth-child(4) { border-left: 0; }

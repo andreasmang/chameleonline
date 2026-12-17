@@ -1,8 +1,8 @@
 <p align="center">
-<img src="files/logos/chameleonline-logo-transparent.png" alt="ChAMELEONLINE" width="300"/>
+<img src="files/logos/chameleon-logo.png" alt="CHAMELEON" width="220"/>
 </p>
 
-Website for events related to *C*omputational and m*A*thematical *ME*thods in machine *LE*arning, *O*ptimization and i*N*ference (**ChAMELEON**).
+Website for events related to *C*omputational and mat*H*em*A*tical *ME*thods in machine *LE*arning, *O*ptimization and i*N*ference (**CHAMELEON**).
 
 **Website:** https://andreasmang.github.io/chameleonline/
 
@@ -12,9 +12,11 @@ The site is built with Jekyll and deployed to GitHub Pages on every push to `mai
 
 | What | Where |
 |------|-------|
+| Summer school 2027 facts (dates, location, status line) | `_data/summerschool2027.yml` |
 | Summer school 2025 content (topics, schedule, speakers, posters, participants, reading list) | `_data/summerschool2025.yml` |
-| Home page | `index.html` |
-| Participants and posters page | `pages/2025-SUMMERSCHOOL.html` |
+| Home page (including the 2027 text) | `index.html` |
+| Summer school 2025 page | `pages/2025-SUMMERSCHOOL.html` |
 | Page template (header, navigation, footer) | `_layouts/default.html` |
+| 2025 funding acknowledgment (shown on both pages) | `_includes/support-2025.html` |
 | Styles | `assets/css/site.css` |
 | Images and logos | `files/` |
