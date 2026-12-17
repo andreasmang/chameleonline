@@ -1,0 +1,2 @@
+{% comment %} Additional support for one edition; set `additional_support` in its data file. Prints nothing if unset. {% endcomment %}
+{% if include.from %}<p class="additional-support"><strong>Additional support:</strong> {% for s in include.from %}<a href="{{ s.url }}">{{ s.name }}</a>, {{ s.host }}{% unless forloop.last %}; {% endunless %}{% endfor %}</p>{% endif %}

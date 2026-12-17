@@ -11,6 +11,10 @@ location: "CBB 124, University of Houston"
 days: 5
 lectures: 8
 
+# In addition to NSF, which is shown at the bottom of every page (_includes/support.html)
+additional_support:
+  - { name: "Research Computing Data Core", host: "University of Houston", url: "https://www.uh.edu/research/rcdc/" }
+
 topics:
   - title: "Introduction to Inverse Problems"
     text: "Forward and inverse problems and the notion of well-posedness, motivated by linear regression, denoising, deblurring, computed tomography, inverse heat conduction, inverse scattering, tumor modeling, and image registration."

@@ -38,6 +38,7 @@ title: CHAMELEON
         <p>Mornings feature lectures that build the foundations. Afternoons feature research talks and hands-on sessions in Python on participants’ own laptops. Participants can present their own work in a poster session.</p>
         <p><strong>{{ next.status }}</strong></p>
         <p>Questions? <a href="mailto:{{ next.contact }}">Email Andreas Mang</a>.</p>
+        {% include additional-support.html from=next.additional_support %}
       </div>
       <aside class="card card-highlight facts" aria-label="Summer School 2027 at a glance">
         <h3>At a glance</h3>
@@ -48,7 +49,6 @@ title: CHAMELEON
           <dt>Audience</dt><dd>{{ next.audience }}</dd>
           <dt>Cost</dt><dd>{{ next.cost }}</dd>
           <dt>Apply by</dt><dd>{{ next.deadline }}</dd>
-          <dt>Support</dt><dd>NSF award <a href="https://www.nsf.gov/awardsearch/show-award/?AWD_ID={{ next.nsf_award }}">DMS-{{ next.nsf_award }}</a></dd>
         </dl>
       </aside>
     </div>
@@ -71,6 +71,7 @@ title: CHAMELEON
       </figure>
       <div>
         <p>The first CHAMELEON summer school introduced participants to mathematical techniques at the intersection of machine learning, inverse problems, and statistical inference, with an emphasis on numerical aspects. It combined morning lectures with hands-on assignments in the afternoon, research talks, and a poster session.</p>
+        {% include additional-support.html from=d.additional_support %}
         <div class="actions">
           <a class="btn" href="{{ '/pages/2025-SUMMERSCHOOL.html' | relative_url }}">Topics, schedule, speakers, and posters</a>
         </div>
@@ -118,4 +119,4 @@ title: CHAMELEON
   </div>
 </section>
 
-{% include support-2025.html %}
+{% include support.html %}

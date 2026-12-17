@@ -10,6 +10,10 @@ format: "In person; lectures in the morning, hands-on work and research talks in
 audience: "Graduate students and early-career researchers"
 cost: "Free of charge"
 deadline: "May 14, 2027, 11:59 PM ET"
-nsf_award: "2145845"
 contact: "andreas.mang@tufts.edu"
 status: "Speakers, schedule, and application details will be announced in early 2027."
+
+# NSF support is shown at the bottom of every page (_includes/support.html).
+# List additional support for 2027 here, in the same format as in summerschool2025.yml:
+# additional_support:
+#   - { name: "", host: "", url: "" }

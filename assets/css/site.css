@@ -242,9 +242,11 @@ details[open] summary::after { content: "\2212"; }
 
 /* Support */
 
-.support { display: flex; align-items: center; gap: 24px; }
-.support img { flex: none; width: 88px; }
-.support p { margin: 0; color: var(--muted); }
+.section-support { background: var(--soft); }
+.support { display: flex; align-items: center; gap: 32px; }
+.support img { flex: none; width: 128px; }
+.support h2 { margin-bottom: 8px; font-size: clamp(1.35rem, 2.6vw, 1.7rem); }
+.support p { margin: 0; font-size: 1.05rem; }
 
 /* Summer school 2025 page */
 
